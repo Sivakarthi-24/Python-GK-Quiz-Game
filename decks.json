@@ -1,0 +1,40 @@
+
+{
+    "decks": [
+        {
+            "name": "General Knowledge",
+            "questions": [
+                {
+                    "text": "What is the capital of India?",
+                    "choices": ["A.Mumbai", "B.New Delhi", "C.Chennai", "D.Delhi"],
+                    "answer": "B"
+                },
+                {
+                    "text": "Which planet is known as the Red Planet?",
+                    "choices": ["A.Earth", "B.Mars", "C.Jupiter", "D.Venus"],
+                    "answer": "B"
+                },
+                {
+                    "text": "How many days are there in a week?",
+                    "choices": ["A.5", "B.6", "C.7", "D.8"],
+                    "answer": "C"
+                },
+                {
+                    "text": "What is the national animal of India?",
+                    "choices": ["A.Lion", "B.Elephant", "C.Tiger", "D.Leopard"],
+                    "answer": "C"
+                },
+                {
+                    "text": "What is the capital of Tamil Nadu?",
+                    "choices": ["A.Madurai", "B.Chennai", "C.Salem", "D.Trichy"],
+                    "answer": "B"
+                },
+                {
+                    "text": "Which is the largest planet in our solar system?",
+                    "choices": ["A.Earth", "B.Saturn", "C.Mars", "D.Jupiter"],
+                    "answer": "D"
+                }
+            ]
+        }
+    ]
+}
