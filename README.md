@@ -1,48 +1,89 @@
-# Python GK Quiz Game 🎯
 
-A simple command-line General Knowledge Quiz Game built using Python. The project presents multiple-choice questions, checks user answers, tracks scores, and calculates the final percentage.
+# QuizCraft – Flashcard & Quiz Trainer
+
+QuizCraft is a Python-based quiz application developed as part of my SkillMe Python Internship. It allows users to test their general knowledge through local quizzes and online multiple-choice quizzes.
 
 ## Features
 
-- Loads quiz questions from a JSON file.
-- Randomly shuffles questions.
-- Multiple-choice questions with four options.
-- Validates user input (A, B, C, or D).
-- Displays correct and incorrect answers.
-- Calculates the final score and percentage.
+- **Local Quiz:** Play quizzes using questions stored in `decks.json`.
+- **Online Quiz:** Fetch multiple-choice questions from the Open Trivia Database API.
+- **Randomized Questions:** Questions and answer choices are shuffled.
+- **Time Limit:** Answer each question within 15 seconds.
+- **Score Tracking:** Displays the final score and percentage.
+- **JSON Storage:** Stores quiz questions and decks in JSON format.
+- **HTML Entity Decoding:** Displays API questions without HTML encoding.
+- **Error Handling:** Handles network errors, API errors, and invalid responses.
+- **Offline Support:** Automatically switches to the local quiz when the online API is unavailable.
 
 ## Technologies Used
 
 - Python
 - JSON
-- Random module
-
-## How to Run
-
-1. Clone or download this repository.
-2. Make sure Python is installed.
-3. Open the project folder.
-4. Run the following command:
-
-```bash
-python main.py
-```
+- Requests Library
+- REST API
+- Open Trivia Database API
 
 ## Project Structure
 
 ```text
 Python-GK-Quiz-Game/
+│
 ├── main.py
+├── api.py
+├── test_api.py
 ├── decks.json
 └── README.md
 ```
 
-## Learning Outcomes
+## Installation
 
-Through this project, I practised Python fundamentals, including loops, conditional statements, functions, JSON file handling, randomization, user input validation, and score calculation.
+1. Clone this repository:
 
-## Author
+```bash
+git clone https://github.com/Sivakarthi-24/Python-GK-Quiz-Game.git
+```
 
-Sivakarthi Annamalai
+2. Navigate to the project folder:
 
-**This project was developed as part of my Python programming learning journey.**
+```bash
+cd Python-GK-Quiz-Game
+```
+
+3. Install the required library:
+
+```bash
+python -m pip install requests
+```
+
+## How to Run
+
+Run the application using:
+
+```bash
+python main.py
+```
+
+Choose your preferred option:
+
+1. Local Quiz
+2. Online Quiz
+
+If the online API is unavailable, QuizCraft automatically switches to the local quiz.
+
+## API Used
+
+**Open Trivia Database**
+
+https://opentdb.com/api_config.php
+
+The application fetches multiple-choice questions using the Open Trivia Database API.
+
+## Internship
+
+Developed as part of my **Python Development Internship at SkillMe**.
+
+---
+
+**Author:** Sivakarthi Annamalai
+
+**GitHub:** https://github.com/Sivakarthi-24
