@@ -1,12 +1,30 @@
-
 import random
 import json
 import time
+from api import fetch_questions, convert_questions
 
 with open("decks.json", "r") as file:
     data = json.load(file)
 
-questions = data["decks"][0]["questions"]
+print("1. Local Quiz")
+print("2. Online Quiz")
+
+choice = input("Choose your quiz: ")
+
+if choice == "2":
+
+    api_questions = fetch_questions(5)
+
+    if api_questions:
+        questions = convert_questions(api_questions)
+
+    else:
+        print("Online quiz unavailable.")
+        print("Switching to local quiz...")
+        questions = data["decks"][0]["questions"]
+
+else:
+    questions = data["decks"][0]["questions"]
 
 score = 0
 
