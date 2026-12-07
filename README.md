@@ -87,3 +87,19 @@ Developed as part of my **Python Development Internship at SkillMe**.
 **Author:** Sivakarthi Annamalai
 
 **GitHub:** https://github.com/Sivakarthi-24
+
+# QuizCraft – Flashcard & Quiz Trainer
+
+QuizCraft is a Python quiz application with both a CLI (`main.py`) and a Flask web interface (`app.py`), local JSON decks (`decks.json`), Open Trivia DB support (`api.py`), progress tracking (`progress.json`), and unit tests (`test_app.py`)[cite: 1, 2, 3, 4].
+
+## Screenshot
+
+![QuizCraft Web Interface](screenshot.png)
+
+## Setup & Installation
+
+1. Open the project folder in VS Code.
+2. Install required packages:
+
+```bash
+python -m pip install flask requests pytest
